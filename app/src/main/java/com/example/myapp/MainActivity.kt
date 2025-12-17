@@ -1,4 +1,4 @@
-package com.example.myapp
+package org.arrahmanic.ksamara
 
 import android.Manifest
 import android.app.Activity

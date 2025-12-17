@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myapp"
+    namespace = "org.arrahmanic.ksamara"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "com.example.myapp"
+        applicationId = "org.arrahmanic.ksamara"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
